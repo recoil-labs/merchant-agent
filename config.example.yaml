@@ -62,7 +62,7 @@ chains:
     # Pinned addresses. At start-up the agent checks them against
     # RecoilPay's registry and refuses to pay if they differ.
     escrow: "0x112a534104ac10E73D57f7C5a4C6469632392173"
-    usdc: "0x73c83DAcc74bB8a704717AC09703b959E74b9705"
+    usdc: "0x036CbD53842c5426634e7929541eC2318f3dCF7e"
     usdc_decimals: 6
     # Your own RPC endpoints. Use `secret:` instead of `url:` for a URL
     # that carries an API key.

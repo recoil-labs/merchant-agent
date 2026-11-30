@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Base Sepolia's USDC is now Circle's** (`0x036CbD53842c5426634e7929541eC2318f3dCF7e`), in `merchant-agent init` and `config.example.yaml`. RecoilPay moved every testnet but BNB Chain Testnet to Circle's testnet USDC. An agent pinned to the old address refuses to start once RecoilPay's registry changes ("differ from RecoilPay's registry"): set `usdc` for `eip155:84532` to the new address, and for Avalanche Fuji (`eip155:43113`) to `0x5425890298aed601595a70AB815c96711a31Bc65`. Arc was already Circle's.
+
 ## 0.3.0
 
 **Merchant-signed purchases, off unless you turn them on.** With purchases
